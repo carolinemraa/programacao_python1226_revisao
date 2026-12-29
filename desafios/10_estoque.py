@@ -56,4 +56,3 @@ print(f"Receita potencial: R$ {receita_potencial:.2f}")
 print(f"Lucro bruto potencial: R$ {lucro_potencial:.2f}")
 
 print("=" * 40)
-
