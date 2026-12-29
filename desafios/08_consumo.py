@@ -14,6 +14,16 @@
 
 
 veiculo = "Fiat Mobi"
-distancia = 360
-litros = 30
+distancia = 200
+litros = 20
 
+# identifique a relação entre distância e combustível, 
+#desenvolva o cálculo e formate o resultado
+
+consumo = distancia / litros
+
+print("CONTROLE DE CONSUMO")
+print(f"Veículo: {veiculo}")
+print(f"Distância: {distancia} km")
+print(f"Combustível: {litros} L")
+print(f"Consumo: {consumo:.2f} km/L")
