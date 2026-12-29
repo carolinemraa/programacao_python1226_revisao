@@ -1,5 +1,2 @@
-print("Sistema de Vendas")
-
-print("Sistema de Estoque")
-
-print("Meu primeiro projeto no GitHub")
+print("Olá, mundo!")
+print("Este é um exemplo de código em Python.")
